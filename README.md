@@ -1,0 +1,11 @@
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+city = input("Enter your city: ")
+hobbies = input("Enter your hobbies (comma separated): ").split(",")
+
+print("\n------ Personal Information ------")
+print("Name     :", name)
+print("Age      :", age)
+print("City     :", city)
+print("Hobbies  :", ", ".join(hobbies))
+print("----------------------------------")
